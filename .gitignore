@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environment (uv creates this; never commit it)
+.venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets: API keys and broker credentials live here, never in git
+.env
+.env.*
+!.env.example
+
+# Real contract notes, tradebooks and account exports go in private/ and stay local
+private/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

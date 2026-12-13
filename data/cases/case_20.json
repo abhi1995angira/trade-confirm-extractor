@@ -1,0 +1,27 @@
+{
+  "contract_note_no": "CNT-26/27-3262081",
+  "trade_date": "2026-11-19",
+  "settlement_no": "6442089",
+  "trades": [
+    {
+      "order_no": "1300498529001200",
+      "trade_no": "65625330",
+      "trade_time": "14:58:56",
+      "symbol": "INFY",
+      "isin": "INE009A01021",
+      "exchange": "NSE",
+      "side": "SELL",
+      "qty": 79,
+      "price": "1461.73"
+    }
+  ],
+  "charges": {
+    "brokerage": "0.00",
+    "stt": "115.48",
+    "exchange_txn": "3.43",
+    "sebi_fee": "0.12",
+    "stamp_duty": "0.00",
+    "gst": "0.64"
+  },
+  "net_amount": "115357.00"
+}

@@ -1,0 +1,16 @@
+CONTRACT NOTE CUM TAX INVOICE (synthetic)
+Contract Note No: CNT-26/27-6637601
+Trade Date: 16/11/2026    Settlement No: 7698256
+
+Order No          Trade No  Time      Symbol      ISIN          Exch  B/S    Qty      Rate
+1300853703406284  17507864  11:20:05  LT          INE018A01030  NSE   BUY     88   3556.60
+1300964508694078  52235350  11:11:07  INFY        INE009A01021  NSE   SELL    35   1545.76
+
+Brokerage             0.00
+STT                 367.08
+Exchange Txn         10.90
+SEBI Fee              0.37
+Stamp Duty           46.95
+GST                   2.03
+Total Charges       427.33
+Net Amount      -259306.53

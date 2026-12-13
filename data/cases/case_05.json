@@ -1,0 +1,38 @@
+{
+  "contract_note_no": "CNT-26/27-6637601",
+  "trade_date": "2026-11-16",
+  "settlement_no": "7698256",
+  "trades": [
+    {
+      "order_no": "1300853703406284",
+      "trade_no": "17507864",
+      "trade_time": "11:20:05",
+      "symbol": "LT",
+      "isin": "INE018A01030",
+      "exchange": "NSE",
+      "side": "BUY",
+      "qty": 88,
+      "price": "3556.60"
+    },
+    {
+      "order_no": "1300964508694078",
+      "trade_no": "52235350",
+      "trade_time": "11:11:07",
+      "symbol": "INFY",
+      "isin": "INE009A01021",
+      "exchange": "NSE",
+      "side": "SELL",
+      "qty": 35,
+      "price": "1545.76"
+    }
+  ],
+  "charges": {
+    "brokerage": "0.00",
+    "stt": "367.08",
+    "exchange_txn": "10.90",
+    "sebi_fee": "0.37",
+    "stamp_duty": "46.95",
+    "gst": "2.03"
+  },
+  "net_amount": "-259306.53"
+}

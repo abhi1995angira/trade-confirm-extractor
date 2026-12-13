@@ -1,0 +1,38 @@
+{
+  "contract_note_no": "CNT-26/27-7722606",
+  "trade_date": "2026-11-27",
+  "settlement_no": "5866294",
+  "trades": [
+    {
+      "order_no": "1300811164978375",
+      "trade_no": "43308443",
+      "trade_time": "11:40:42",
+      "symbol": "SBIN",
+      "isin": "INE062A01020",
+      "exchange": "NSE",
+      "side": "SELL",
+      "qty": 53,
+      "price": "761.98"
+    },
+    {
+      "order_no": "1300519083705463",
+      "trade_no": "39854548",
+      "trade_time": "11:03:59",
+      "symbol": "RELIANCE",
+      "isin": "INE002A01018",
+      "exchange": "NSE",
+      "side": "BUY",
+      "qty": 49,
+      "price": "1337.36"
+    }
+  ],
+  "charges": {
+    "brokerage": "0.00",
+    "stt": "105.92",
+    "exchange_txn": "3.15",
+    "sebi_fee": "0.11",
+    "stamp_duty": "9.83",
+    "gst": "0.59"
+  },
+  "net_amount": "-25265.30"
+}

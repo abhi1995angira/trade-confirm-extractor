@@ -1,0 +1,27 @@
+{
+  "contract_note_no": "CNT-26/27-2195773",
+  "trade_date": "2026-11-13",
+  "settlement_no": "5033115",
+  "trades": [
+    {
+      "order_no": "1300346673404045",
+      "trade_no": "42035886",
+      "trade_time": "11:40:03",
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "exchange": "NSE",
+      "side": "SELL",
+      "qty": 34,
+      "price": "2299.68"
+    }
+  ],
+  "charges": {
+    "brokerage": "0.00",
+    "stt": "78.19",
+    "exchange_txn": "2.32",
+    "sebi_fee": "0.08",
+    "stamp_duty": "0.00",
+    "gst": "0.43"
+  },
+  "net_amount": "78108.10"
+}

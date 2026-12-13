@@ -1,0 +1,60 @@
+{
+  "contract_note_no": "CNT-26/27-3340845",
+  "trade_date": "2026-11-26",
+  "settlement_no": "2472189",
+  "trades": [
+    {
+      "order_no": "1300744657758783",
+      "trade_no": "33357554",
+      "trade_time": "14:51:09",
+      "symbol": "ITC",
+      "isin": "INE154A01025",
+      "exchange": "NSE",
+      "side": "BUY",
+      "qty": 54,
+      "price": "422.29"
+    },
+    {
+      "order_no": "1300865134782024",
+      "trade_no": "87844239",
+      "trade_time": "14:46:19",
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "exchange": "NSE",
+      "side": "BUY",
+      "qty": 39,
+      "price": "2352.23"
+    },
+    {
+      "order_no": "1300873910680258",
+      "trade_no": "32775593",
+      "trade_time": "15:14:49",
+      "symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "exchange": "NSE",
+      "side": "SELL",
+      "qty": 87,
+      "price": "1295.45"
+    },
+    {
+      "order_no": "1300260924151492",
+      "trade_no": "51663795",
+      "trade_time": "11:17:41",
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "exchange": "NSE",
+      "side": "SELL",
+      "qty": 12,
+      "price": "1663.24"
+    }
+  ],
+  "charges": {
+    "brokerage": "0.00",
+    "stt": "247.20",
+    "exchange_txn": "7.34",
+    "sebi_fee": "0.25",
+    "stamp_duty": "17.18",
+    "gst": "1.37"
+  },
+  "net_amount": "17849.06"
+}

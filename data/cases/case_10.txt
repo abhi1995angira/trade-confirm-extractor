@@ -1,0 +1,18 @@
+CONTRACT NOTE CUM TAX INVOICE (synthetic)
+Contract Note No: CNT-26/27-8075854
+Trade Date: 16/11/2026    Settlement No: 3586084
+
+Order No          Trade No  Time      Symbol      ISIN          Exch  B/S    Qty      Rate
+1300110149503297  18135295  12:54:53  SBIN        INE062A01020  NSE   BUY     87    797.36
+1300491929601508  28814949  13:05:24  ICICIBANK   INE090A01021  NSE   BUY     32   1339.08
+1300944297304039  83863413  10:08:28  RELIANCE    INE002A01018  NSE   BUY     10   1271.21
+1300261343158181  32321899  12:56:57  INFY        INE009A01021  BSE   BUY     12   1522.82
+
+Brokerage             0.00
+STT                 143.21
+Exchange Txn          4.25
+SEBI Fee              0.14
+Stamp Duty           21.48
+GST                   0.79
+Total Charges       169.87
+Net Amount      -143376.69

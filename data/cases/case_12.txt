@@ -1,0 +1,15 @@
+CONTRACT NOTE CUM TAX INVOICE (synthetic)
+Contract Note No: CNT-26/27-2195773
+Trade Date: 13/11/2026    Settlement No: 5033115
+
+Order No          Trade No  Time      Symbol      ISIN          Exch  B/S    Qty      Rate
+1300346673404045  42035886  11:40:03  ASIANPAINT  INE021A01026  NSE   SELL    34   2299.68
+
+Brokerage             0.00
+STT                  78.19
+Exchange Txn          2.32
+SEBI Fee              0.08
+Stamp Duty            0.00
+GST                   0.43
+Total Charges        81.02
+Net Amount        78108.10

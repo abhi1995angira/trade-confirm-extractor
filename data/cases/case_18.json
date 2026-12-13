@@ -1,0 +1,38 @@
+{
+  "contract_note_no": "CNT-26/27-6851696",
+  "trade_date": "2026-11-10",
+  "settlement_no": "5472441",
+  "trades": [
+    {
+      "order_no": "1300591874457344",
+      "trade_no": "36445607",
+      "trade_time": "12:33:54",
+      "symbol": "ITC",
+      "isin": "INE154A01025",
+      "exchange": "NSE",
+      "side": "SELL",
+      "qty": 1,
+      "price": "400.86"
+    },
+    {
+      "order_no": "1300136786184083",
+      "trade_no": "50308572",
+      "trade_time": "13:51:57",
+      "symbol": "SBIN",
+      "isin": "INE062A01020",
+      "exchange": "NSE",
+      "side": "SELL",
+      "qty": 80,
+      "price": "765.60"
+    }
+  ],
+  "charges": {
+    "brokerage": "0.00",
+    "stt": "61.65",
+    "exchange_txn": "1.83",
+    "sebi_fee": "0.06",
+    "stamp_duty": "0.00",
+    "gst": "0.34"
+  },
+  "net_amount": "61584.98"
+}

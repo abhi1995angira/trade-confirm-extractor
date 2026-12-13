@@ -1,0 +1,49 @@
+{
+  "contract_note_no": "CNT-26/27-8961380",
+  "trade_date": "2026-11-06",
+  "settlement_no": "4107245",
+  "trades": [
+    {
+      "order_no": "1300047543377362",
+      "trade_no": "98753260",
+      "trade_time": "11:19:27",
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "exchange": "NSE",
+      "side": "SELL",
+      "qty": 74,
+      "price": "2492.51"
+    },
+    {
+      "order_no": "1300697732084371",
+      "trade_no": "58966946",
+      "trade_time": "10:43:49",
+      "symbol": "ITC",
+      "isin": "INE154A01025",
+      "exchange": "NSE",
+      "side": "BUY",
+      "qty": 13,
+      "price": "440.38"
+    },
+    {
+      "order_no": "1300080092702123",
+      "trade_no": "91756179",
+      "trade_time": "15:01:46",
+      "symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "exchange": "BSE",
+      "side": "SELL",
+      "qty": 90,
+      "price": "1281.19"
+    }
+  ],
+  "charges": {
+    "brokerage": "0.00",
+    "stt": "305.48",
+    "exchange_txn": "9.07",
+    "sebi_fee": "0.31",
+    "stamp_duty": "0.86",
+    "gst": "1.69"
+  },
+  "net_amount": "293710.49"
+}

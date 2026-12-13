@@ -1,0 +1,60 @@
+{
+  "contract_note_no": "CNT-26/27-4727085",
+  "trade_date": "2026-11-09",
+  "settlement_no": "3533779",
+  "trades": [
+    {
+      "order_no": "1300622763619778",
+      "trade_no": "23419256",
+      "trade_time": "09:55:00",
+      "symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "exchange": "NSE",
+      "side": "BUY",
+      "qty": 2,
+      "price": "1355.77"
+    },
+    {
+      "order_no": "1300076797726849",
+      "trade_no": "42787299",
+      "trade_time": "12:36:48",
+      "symbol": "BHARTIARTL",
+      "isin": "INE397D01024",
+      "exchange": "BSE",
+      "side": "SELL",
+      "qty": 17,
+      "price": "1554.10"
+    },
+    {
+      "order_no": "1300720726006289",
+      "trade_no": "80993218",
+      "trade_time": "09:19:16",
+      "symbol": "ITC",
+      "isin": "INE154A01025",
+      "exchange": "BSE",
+      "side": "SELL",
+      "qty": 79,
+      "price": "405.63"
+    },
+    {
+      "order_no": "1300119785403991",
+      "trade_no": "84252420",
+      "trade_time": "10:39:53",
+      "symbol": "BHARTIARTL",
+      "isin": "INE397D01024",
+      "exchange": "NSE",
+      "side": "BUY",
+      "qty": 18,
+      "price": "1567.90"
+    }
+  ],
+  "charges": {
+    "brokerage": "0.00",
+    "stt": "89.40",
+    "exchange_txn": "2.66",
+    "sebi_fee": "0.09",
+    "stamp_duty": "4.64",
+    "gst": "0.50"
+  },
+  "net_amount": "27433.44"
+}

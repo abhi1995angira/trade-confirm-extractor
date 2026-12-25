@@ -133,8 +133,10 @@ def render_txt(note: ContractNote) -> str:
         f"Contract Note No: {note.contract_note_no}",
         f"Trade Date: {note.trade_date.strftime('%d/%m/%Y')}    Settlement No: {settlement}",
         "",
-        (f"{'Order No':<18}{'Trade No':<10}{'Time':<10}{'Symbol':<12}{'ISIN':<14}"
-        f"{'Exch':<6}{'B/S':<5}{'Qty':>5}{'Rate':>10}"),
+        (
+            f"{'Order No':<18}{'Trade No':<10}{'Time':<10}{'Symbol':<12}{'ISIN':<14}"
+            f"{'Exch':<6}{'B/S':<5}{'Qty':>5}{'Rate':>10}"
+        ),
     ]
     for t in note.trades:
         lines.append(

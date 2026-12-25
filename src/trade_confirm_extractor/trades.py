@@ -18,22 +18,28 @@ class Trade:
 
 
 def read_trades(path: Path) -> Iterator[Trade]:
-    with open(path, mode='r', newline='', encoding='utf-8') as file:
+    with open(path, mode="r", newline="", encoding="utf-8") as file:
         reader = csv.reader(file)
         next(reader, None)  # Skips the header row safely
         for row in reader:
             try:
                 if row[2] == "":
                     raise ValueError("Currency cant be empty")
-                if row[4] not in {'BUY', 'SELL'}:
+                if row[4] not in {"BUY", "SELL"}:
                     raise ValueError("Direction should be BUY or SELL")
-                raw_item = [int(row[0]), datetime.strptime(row[1], "%Y%m%d").date(), row[2],
-                            Decimal(row[3]), row[4]]
+                raw_item = [
+                    int(row[0]),
+                    datetime.strptime(row[1], "%Y%m%d").date(),
+                    row[2],
+                    Decimal(row[3]),
+                    row[4],
+                ]
                 item = Trade(*raw_item)
             except (InvalidOperation, ValueError) as e:
                 print(e)
                 continue
             yield item
+
 
 # use trades = list(read_trades)
 def net_by_currency(trades: Iterable[Trade]) -> dict[str, Decimal]:

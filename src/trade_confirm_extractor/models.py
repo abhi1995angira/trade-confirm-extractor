@@ -35,14 +35,21 @@ class Charges:
 
     @property
     def total(self) -> Decimal:
-        return self.brokerage + self.stt + self.exchange_txn + self.sebi_fee + self.stamp_duty + self.gst
+        return (
+            self.brokerage
+            + self.stt
+            + self.exchange_txn
+            + self.sebi_fee
+            + self.stamp_duty
+            + self.gst
+        )
 
 
 @dataclass(frozen=True)
 class ContractNote:
     contract_note_no: str
     trade_date: date
-    settlement_no: str | None      # None for the "missing" messy case
-    trades: list[TradeLine]        # one note, 1 to 4 trade lines
+    settlement_no: str | None  # None for the "missing" messy case
+    trades: list[TradeLine]  # one note, 1 to 4 trade lines
     charges: Charges
     net_amount: Decimal

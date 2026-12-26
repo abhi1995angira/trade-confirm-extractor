@@ -11,7 +11,6 @@ Run:  uv run python scripts/make_dataset.py
 
 import json
 import random
-from dataclasses import asdict
 from datetime import date, time
 from decimal import Decimal
 from pathlib import Path
@@ -103,6 +102,11 @@ def make_charges(trades: list[TradeLine]) -> Charges:
 
 
 def make_note(rng: random.Random, case_no: int) -> ContractNote:
+    # TODO(Abhi), Week 2 step 4: use case_no to build the planned case mix.
+    #   cases 1-8: one trade; 9-14: 2 to 4 trades; 15-16: all trades on BSE;
+    #   17: date written "5 Nov 2026" style (render_txt needs to know this);
+    #   18: settlement_no=None; 19: the note pasted into an informal email;
+    #   20: your pick. hint: module-level sets like EMAIL_CASES = {19}.
     """Invent one whole contract note: 1 to 4 trades plus charges and net amount."""
     trades_count = rng.randint(1, 4)
     trades = [make_trade(rng) for _ in range(trades_count)]
@@ -160,18 +164,6 @@ def render_txt(note: ContractNote) -> str:
     return "\n".join(lines) + "\n"
 
 
-def to_json(note: ContractNote) -> dict:
-    """Turn a ContractNote into the answer-key dict that is saved as JSON."""
-    d = asdict(note)  # nested trades and charges become dicts too
-    d["trade_date"] = note.trade_date.isoformat()
-    d["net_amount"] = str(note.net_amount)
-    d["charges"] = {name: str(value) for name, value in d["charges"].items()}
-    for trade in d["trades"]:
-        trade["trade_time"] = trade["trade_time"].isoformat()
-        trade["price"] = str(trade["price"])
-    return d
-
-
 def main() -> None:
     rng = random.Random(SEED)
 
@@ -181,7 +173,7 @@ def main() -> None:
         stem = OUT_DIR / f"case_{case_no:02d}"
         stem.with_suffix(".txt").write_text(render_txt(note), encoding="utf-8")
         stem.with_suffix(".json").write_text(
-            json.dumps(to_json(note), indent=2) + "\n", encoding="utf-8"
+            json.dumps(note.model_dump(mode="json"), indent=2) + "\n", encoding="utf-8"
         )
     print(f"Wrote {NUM_CASES} cases to {OUT_DIR}/")
 

@@ -31,15 +31,13 @@ def load_system_prompt() -> str:
 
 def extract(note_text: str) -> ContractNote:
     """Extract one contract note. Raises if Claude did not finish cleanly."""
-    # TODO(Abhi): call client.messages.parse and return the parsed ContractNote.
-    #   - model=MODEL, max_tokens=16000
-    #   - system=load_system_prompt()
-    #   - messages=[{"role": "user", "content": note_text}]
-    #   - output_format=ContractNote   (this is the structured-output part)
-    #   Then:
-    #   - if response.stop_reason != "end_turn": raise RuntimeError naming the
-    #     stop_reason. Other values (max_tokens, refusal,
-    #     schema_enforcement_failed) mean the output can't be trusted.
-    #   - return response.parsed_output
-    #   Docs: the "Structured outputs" page at platform.claude.com/docs
-    raise NotImplementedError
+    response = client.messages.parse(
+        model=MODEL,
+        max_tokens=16000,
+        system=load_system_prompt(),
+        messages=[{"role": "user", "content": note_text}],
+        output_format=ContractNote,
+    )
+    if response.stop_reason != "end_turn":
+        raise RuntimeError(f"No usable output: {response.stop_reason}")
+    return response.parsed_output

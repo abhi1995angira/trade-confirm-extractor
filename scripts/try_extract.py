@@ -26,10 +26,12 @@ def main() -> None:
 
     print(json.dumps(got, indent=2))
     if note != expected_note:
-        print("MSIMATCH")
+        print("MISMATCH")
         for field in ContractNote.model_fields:
             if getattr(note, field) != getattr(expected_note, field):
-                print("Difference found in field:", field)
+                print(
+                    f"{field}: expected {getattr(expected_note, field)}, got {getattr(note, field)}"
+                )
     else:
         print("MATCH")
 

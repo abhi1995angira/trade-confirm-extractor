@@ -1,38 +1,27 @@
 {
-  "contract_note_no": "CNT-26/27-3374754",
-  "trade_date": "2026-11-25",
-  "settlement_no": "5229731",
+  "contract_note_no": "CNT-26/27-6637601",
+  "trade_date": "2026-11-16",
+  "settlement_no": "7698256",
   "trades": [
     {
-      "order_no": "1300076519237216",
-      "trade_no": "81498611",
-      "trade_time": "10:23:40",
+      "order_no": "1300964508694078",
+      "trade_no": "52235350",
+      "trade_time": "11:11:07",
       "symbol": "INFY",
       "isin": "INE009A01021",
       "exchange": "NSE",
-      "side": "BUY",
-      "qty": 11,
-      "price": "1461.13"
-    },
-    {
-      "order_no": "1300466461768998",
-      "trade_no": "38427073",
-      "trade_time": "14:09:31",
-      "symbol": "RELIANCE",
-      "isin": "INE002A01018",
-      "exchange": "NSE",
-      "side": "BUY",
-      "qty": 34,
-      "price": "1320.77"
+      "side": "SELL",
+      "qty": 35,
+      "price": "1545.76"
     }
   ],
   "charges": {
     "brokerage": "0.00",
-    "stt": "60.98",
-    "exchange_txn": "1.81",
-    "sebi_fee": "0.06",
-    "stamp_duty": "9.15",
-    "gst": "0.34"
+    "stt": "54.10",
+    "exchange_txn": "1.61",
+    "sebi_fee": "0.05",
+    "stamp_duty": "0.00",
+    "gst": "0.30"
   },
-  "net_amount": "-61050.95"
+  "net_amount": "54045.54"
 }

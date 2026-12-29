@@ -46,3 +46,18 @@ def test_same_seed_same_note() -> None:
     note2 = make_dataset.make_note(random.Random(42), case_no=1)
 
     assert note1 == note2
+
+
+def test_no_settlement() -> None:
+    note = make_dataset.make_note(random.Random(42), case_no=18)
+    assert note.settlement_no is None
+    assert "Settlement" not in make_dataset.render_txt(note, 18)
+
+
+def test_email_render() -> None:
+    render = make_dataset.render_txt(make_dataset.make_note(random.Random(42), 19), 19)
+    assert render.endswith("\nThanks\nSanjay Malhotra\n")
+
+
+def test_format_inr() -> None:
+    assert make_dataset.format_inr(Decimal("115357.00")) == "1,15,357.00"

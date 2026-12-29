@@ -1,60 +1,27 @@
 {
-  "contract_note_no": "CNT-26/27-6089806",
-  "trade_date": "2026-11-04",
-  "settlement_no": "5159230",
+  "contract_note_no": "CNT-26/27-0938483",
+  "trade_date": "2026-11-11",
+  "settlement_no": "3842788",
   "trades": [
     {
-      "order_no": "1300947268892251",
-      "trade_no": "11540956",
-      "trade_time": "15:26:31",
-      "symbol": "SBIN",
-      "isin": "INE062A01020",
-      "exchange": "NSE",
+      "order_no": "1300758663022120",
+      "trade_no": "84752529",
+      "trade_time": "11:14:56",
+      "symbol": "TCS",
+      "isin": "INE467B01029",
+      "exchange": "BSE",
       "side": "SELL",
-      "qty": 68,
-      "price": "807.67"
-    },
-    {
-      "order_no": "1300322601660137",
-      "trade_no": "68353204",
-      "trade_time": "10:41:22",
-      "symbol": "HDFCBANK",
-      "isin": "INE040A01034",
-      "exchange": "NSE",
-      "side": "SELL",
-      "qty": 99,
-      "price": "1730.89"
-    },
-    {
-      "order_no": "1300953939770716",
-      "trade_no": "93926371",
-      "trade_time": "11:57:59",
-      "symbol": "LT",
-      "isin": "INE018A01030",
-      "exchange": "NSE",
-      "side": "SELL",
-      "qty": 65,
-      "price": "3421.17"
-    },
-    {
-      "order_no": "1300657132452561",
-      "trade_no": "53507489",
-      "trade_time": "13:41:50",
-      "symbol": "BHARTIARTL",
-      "isin": "INE397D01024",
-      "exchange": "NSE",
-      "side": "BUY",
-      "qty": 48,
-      "price": "1617.44"
+      "qty": 35,
+      "price": "3382.19"
     }
   ],
   "charges": {
     "brokerage": "0.00",
-    "stt": "526.29",
-    "exchange_txn": "15.63",
-    "sebi_fee": "0.53",
-    "stamp_duty": "11.65",
-    "gst": "2.91"
+    "stt": "118.38",
+    "exchange_txn": "3.52",
+    "sebi_fee": "0.12",
+    "stamp_duty": "0.00",
+    "gst": "0.66"
   },
-  "net_amount": "370461.59"
+  "net_amount": "118253.97"
 }

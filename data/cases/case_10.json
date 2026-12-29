@@ -1,60 +1,49 @@
 {
-  "contract_note_no": "CNT-26/27-8075854",
-  "trade_date": "2026-11-16",
-  "settlement_no": "3586084",
+  "contract_note_no": "CNT-26/27-8517169",
+  "trade_date": "2026-11-27",
+  "settlement_no": "3337174",
   "trades": [
     {
-      "order_no": "1300110149503297",
-      "trade_no": "18135295",
-      "trade_time": "12:54:53",
+      "order_no": "1300947268892251",
+      "trade_no": "11540956",
+      "trade_time": "15:26:31",
       "symbol": "SBIN",
       "isin": "INE062A01020",
       "exchange": "NSE",
-      "side": "BUY",
-      "qty": 87,
-      "price": "797.36"
+      "side": "SELL",
+      "qty": 68,
+      "price": "807.67"
     },
     {
-      "order_no": "1300491929601508",
-      "trade_no": "28814949",
-      "trade_time": "13:05:24",
-      "symbol": "ICICIBANK",
-      "isin": "INE090A01021",
+      "order_no": "1300322601660137",
+      "trade_no": "68353204",
+      "trade_time": "10:41:22",
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
       "exchange": "NSE",
-      "side": "BUY",
-      "qty": 32,
-      "price": "1339.08"
+      "side": "SELL",
+      "qty": 99,
+      "price": "1730.89"
     },
     {
-      "order_no": "1300944297304039",
-      "trade_no": "83863413",
-      "trade_time": "10:08:28",
-      "symbol": "RELIANCE",
-      "isin": "INE002A01018",
+      "order_no": "1300953939770716",
+      "trade_no": "93926371",
+      "trade_time": "11:57:59",
+      "symbol": "LT",
+      "isin": "INE018A01030",
       "exchange": "NSE",
-      "side": "BUY",
-      "qty": 10,
-      "price": "1271.21"
-    },
-    {
-      "order_no": "1300261343158181",
-      "trade_no": "32321899",
-      "trade_time": "12:56:57",
-      "symbol": "INFY",
-      "isin": "INE009A01021",
-      "exchange": "BSE",
-      "side": "BUY",
-      "qty": 12,
-      "price": "1522.82"
+      "side": "SELL",
+      "qty": 65,
+      "price": "3421.17"
     }
   ],
   "charges": {
     "brokerage": "0.00",
-    "stt": "143.21",
-    "exchange_txn": "4.25",
-    "sebi_fee": "0.14",
-    "stamp_duty": "21.48",
-    "gst": "0.79"
+    "stt": "448.66",
+    "exchange_txn": "13.33",
+    "sebi_fee": "0.45",
+    "stamp_duty": "0.00",
+    "gst": "2.48"
   },
-  "net_amount": "-143376.69"
+  "net_amount": "448190.80"
 }

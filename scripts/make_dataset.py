@@ -15,6 +15,8 @@ from datetime import date, time
 from decimal import Decimal
 from pathlib import Path
 
+from babel.numbers import format_decimal
+
 from trade_confirm_extractor.models import SIDES, Charges, ContractNote, Side, TradeLine
 
 OUT_DIR = Path("data/cases")
@@ -46,13 +48,13 @@ STAMP_DUTY_RATE = Decimal("0.00015")  # 0.015% of BUY value only
 GST_RATE = Decimal("0.18")  # 18% of (brokerage + exchange_txn + sebi_fee)
 
 
-def make_trade(rng: random.Random) -> TradeLine:
+def make_trade(rng: random.Random, given_exchange: str | None = None) -> TradeLine:
     """Invent one random trade line."""
     symbol, isin, base_price = rng.choice(STOCKS)
     price = Decimal(str(base_price * rng.uniform(0.95, 1.05))).quantize(TWO_PLACES)
     side = rng.choice(SIDES)
     qty = rng.randint(1, 100)
-    exchange = "NSE" if rng.random() < 0.9 else "BSE"
+    exchange = given_exchange or ("NSE" if rng.random() < 0.9 else "BSE")
     order_no = f"1300{rng.randint(0, 10**12 - 1):012d}"
     trade_no = str(rng.randint(10**7, 10**8 - 1))
 
@@ -102,20 +104,24 @@ def make_charges(trades: list[TradeLine]) -> Charges:
 
 
 def make_note(rng: random.Random, case_no: int) -> ContractNote:
-    # TODO(Abhi), Week 2 step 4: use case_no to build the planned case mix.
-    #   cases 1-8: one trade; 9-14: 2 to 4 trades; 15-16: all trades on BSE;
-    #   17: date written "5 Nov 2026" style (render_txt needs to know this);
-    #   18: settlement_no=None; 19: the note pasted into an informal email;
-    #   20: your pick. hint: module-level sets like EMAIL_CASES = {19}.
     """Invent one whole contract note: 1 to 4 trades plus charges and net amount."""
-    trades_count = rng.randint(1, 4)
-    trades = [make_trade(rng) for _ in range(trades_count)]
+    trades_count = (
+        1
+        if 0 < case_no < 9
+        else rng.randint(2, 4)
+        if 8 < case_no < 15
+        else rng.randint(1, 4)
+    )
+    trades = [
+        (make_trade(rng, "BSE") if 14 < case_no < 17 else make_trade(rng))
+        for _ in range(trades_count)
+    ]
     charges = make_charges(trades)
     trade_date = None
     while trade_date is None or trade_date.weekday() >= 5:
         trade_date = date(2026, 11, rng.randint(1, 30))
     contract_note_no = f"CNT-26/27-{rng.randint(0, 10**7 - 1):07d}"
-    settlement_no = f"{rng.randint(0, 10**7 - 1):07d}"
+    settlement_no = f"{rng.randint(0, 10**7 - 1):07d}" if case_no != 18 else None
     sell_value = side_value(trades, "SELL")
     buy_value = side_value(trades, "BUY")
     net_amount = sell_value - buy_value - charges.total
@@ -129,13 +135,26 @@ def make_note(rng: random.Random, case_no: int) -> ContractNote:
     )
 
 
-def render_txt(note: ContractNote) -> str:
+def format_inr(num: Decimal) -> str:
+    return format_decimal(num, format="#,##,##0.00", locale="en_IN")
+
+
+def render_txt(note: ContractNote, case_no: int) -> str:
     """Turn a ContractNote into text laid out like a broker contract note."""
-    settlement = note.settlement_no or "-"
+    settlement = note.settlement_no
+    extra_lines_email_view = [
+        "Hi Rahul,\n",
+        "Sending yesterday's contract note, can you check the charges?\n",
+    ]
+    extra_lines_email_signoff = ["\nThanks", "Sanjay Malhotra"]
+    dt = note.trade_date
+    fmt = format_inr if case_no == 20 else str
+
     lines = [
         "CONTRACT NOTE CUM TAX INVOICE (synthetic)",
         f"Contract Note No: {note.contract_note_no}",
-        f"Trade Date: {note.trade_date.strftime('%d/%m/%Y')}    Settlement No: {settlement}",
+        f"Trade Date: {(dt.strftime('%d/%m/%Y') if case_no != 17 else f'{dt.day} {dt:%b %Y}')}    "
+        + (f"Settlement No: {settlement}" if note.settlement_no is not None else ""),
         "",
         (
             f"{'Order No':<18}{'Trade No':<10}{'Time':<10}{'Symbol':<12}{'ISIN':<14}"
@@ -145,7 +164,7 @@ def render_txt(note: ContractNote) -> str:
     for t in note.trades:
         lines.append(
             f"{t.order_no:<18}{t.trade_no:<10}{t.trade_time.strftime('%H:%M:%S'):<10}"
-            f"{t.symbol:<12}{t.isin:<14}{t.exchange:<6}{t.side:<5}{t.qty:>5}{t.price:>10}"
+            f"{t.symbol:<12}{t.isin:<14}{t.exchange:<6}{t.side:<5}{t.qty:>5}{fmt(t.price):>10}"
         )
 
     c = note.charges
@@ -160,8 +179,13 @@ def render_txt(note: ContractNote) -> str:
         ("Net Amount", note.net_amount),
     ]
     lines.append("")
-    lines.extend(f"{label:<14}{amount:>12}" for label, amount in charge_rows)
-    return "\n".join(lines) + "\n"
+    lines.extend(f"{label:<14}{fmt(amount):>12}" for label, amount in charge_rows)
+    final_lines = (
+        (extra_lines_email_view + lines + extra_lines_email_signoff)
+        if case_no == 19
+        else lines
+    )
+    return "\n".join(final_lines) + "\n"
 
 
 def main() -> None:
@@ -171,7 +195,7 @@ def main() -> None:
     for case_no in range(1, NUM_CASES + 1):
         note = make_note(rng, case_no)
         stem = OUT_DIR / f"case_{case_no:02d}"
-        stem.with_suffix(".txt").write_text(render_txt(note), encoding="utf-8")
+        stem.with_suffix(".txt").write_text(render_txt(note, case_no), encoding="utf-8")
         stem.with_suffix(".json").write_text(
             json.dumps(note.model_dump(mode="json"), indent=2) + "\n", encoding="utf-8"
         )

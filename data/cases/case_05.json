@@ -1,38 +1,27 @@
 {
-  "contract_note_no": "CNT-26/27-6637601",
-  "trade_date": "2026-11-16",
-  "settlement_no": "7698256",
+  "contract_note_no": "CNT-26/27-6377459",
+  "trade_date": "2026-11-04",
+  "settlement_no": "4663623",
   "trades": [
     {
-      "order_no": "1300853703406284",
-      "trade_no": "17507864",
-      "trade_time": "11:20:05",
-      "symbol": "LT",
-      "isin": "INE018A01030",
+      "order_no": "1300321147883146",
+      "trade_no": "20709497",
+      "trade_time": "11:22:08",
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
       "exchange": "NSE",
       "side": "BUY",
-      "qty": 88,
-      "price": "3556.60"
-    },
-    {
-      "order_no": "1300964508694078",
-      "trade_no": "52235350",
-      "trade_time": "11:11:07",
-      "symbol": "INFY",
-      "isin": "INE009A01021",
-      "exchange": "NSE",
-      "side": "SELL",
-      "qty": 35,
-      "price": "1545.76"
+      "qty": 6,
+      "price": "2326.15"
     }
   ],
   "charges": {
     "brokerage": "0.00",
-    "stt": "367.08",
-    "exchange_txn": "10.90",
-    "sebi_fee": "0.37",
-    "stamp_duty": "46.95",
-    "gst": "2.03"
+    "stt": "13.96",
+    "exchange_txn": "0.41",
+    "sebi_fee": "0.01",
+    "stamp_duty": "2.09",
+    "gst": "0.08"
   },
-  "net_amount": "-259306.53"
+  "net_amount": "-13973.45"
 }

@@ -1,60 +1,38 @@
 {
-  "contract_note_no": "CNT-26/27-4130808",
-  "trade_date": "2026-11-19",
-  "settlement_no": "9712650",
+  "contract_note_no": "CNT-26/27-7973915",
+  "trade_date": "2026-11-05",
+  "settlement_no": "9224173",
   "trades": [
     {
-      "order_no": "1300862361016774",
-      "trade_no": "71070189",
-      "trade_time": "11:50:47",
-      "symbol": "INFY",
-      "isin": "INE009A01021",
-      "exchange": "NSE",
-      "side": "BUY",
-      "qty": 50,
-      "price": "1449.70"
-    },
-    {
-      "order_no": "1300635906343638",
-      "trade_no": "82772208",
-      "trade_time": "09:48:17",
-      "symbol": "SBIN",
-      "isin": "INE062A01020",
-      "exchange": "NSE",
-      "side": "SELL",
-      "qty": 20,
-      "price": "815.73"
-    },
-    {
-      "order_no": "1300174079861243",
-      "trade_no": "17634247",
-      "trade_time": "13:52:20",
+      "order_no": "1300120342736258",
+      "trade_no": "58718453",
+      "trade_time": "12:02:56",
       "symbol": "ICICIBANK",
       "isin": "INE090A01021",
-      "exchange": "BSE",
-      "side": "SELL",
-      "qty": 65,
-      "price": "1242.43"
-    },
-    {
-      "order_no": "1300261399523052",
-      "trade_no": "64193837",
-      "trade_time": "10:20:28",
-      "symbol": "HDFCBANK",
-      "isin": "INE040A01034",
       "exchange": "NSE",
       "side": "BUY",
       "qty": 77,
-      "price": "1759.73"
+      "price": "1334.13"
+    },
+    {
+      "order_no": "1300076519237216",
+      "trade_no": "81498611",
+      "trade_time": "10:23:40",
+      "symbol": "TCS",
+      "isin": "INE467B01029",
+      "exchange": "NSE",
+      "side": "BUY",
+      "qty": 11,
+      "price": "3345.27"
     }
   ],
   "charges": {
     "brokerage": "0.00",
-    "stt": "305.06",
-    "exchange_txn": "9.06",
-    "sebi_fee": "0.31",
-    "stamp_duty": "31.20",
-    "gst": "1.69"
+    "stt": "139.53",
+    "exchange_txn": "4.14",
+    "sebi_fee": "0.14",
+    "stamp_duty": "20.93",
+    "gst": "0.77"
   },
-  "net_amount": "-111258.98"
+  "net_amount": "-139691.49"
 }

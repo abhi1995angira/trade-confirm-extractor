@@ -1,16 +1,16 @@
 CONTRACT NOTE CUM TAX INVOICE (synthetic)
-Contract Note No: CNT-26/27-7722606
-Trade Date: 27/11/2026    Settlement No: 5866294
+Contract Note No: CNT-26/27-4374922
+Trade Date: 11/11/2026    Settlement No: 3426900
 
 Order No          Trade No  Time      Symbol      ISIN          Exch  B/S    Qty      Rate
-1300811164978375  43308443  11:40:42  SBIN        INE062A01020  NSE   SELL    53    761.98
-1300519083705463  39854548  11:03:59  RELIANCE    INE002A01018  NSE   BUY     49   1337.36
+1300626594012825  43046464  14:31:10  HDFCBANK    INE040A01034  BSE   BUY     52   1716.16
+1300642773523346  85863473  14:00:30  ASIANPAINT  INE021A01026  BSE   BUY     54   2289.54
 
 Brokerage             0.00
-STT                 105.92
-Exchange Txn          3.15
-SEBI Fee              0.11
-Stamp Duty            9.83
-GST                   0.59
-Total Charges       119.60
-Net Amount       -25265.30
+STT                 212.88
+Exchange Txn          6.32
+SEBI Fee              0.21
+Stamp Duty           31.93
+GST                   1.18
+Total Charges       252.52
+Net Amount      -213128.00

@@ -3,13 +3,13 @@ Contract Note No: CNT-26/27-4667265
 Trade Date: 19/11/2026    Settlement No: 0109031
 
 Order No          Trade No  Time      Symbol      ISIN          Exch  B/S    Qty      Rate
-1300771590378377  83140807  13:04:06  HDFCBANK    INE040A01034  NSE   BUY     72   1652.17
+1300217158893990  97226012  14:12:36  INFY        INE009A01021  NSE   BUY     65   1439.05
 
 Brokerage             0.00
-STT                 118.96
-Exchange Txn          3.53
-SEBI Fee              0.12
-Stamp Duty           17.84
-GST                   0.66
-Total Charges       141.11
-Net Amount      -119097.35
+STT                  93.54
+Exchange Txn          2.78
+SEBI Fee              0.09
+Stamp Duty           14.03
+GST                   0.52
+Total Charges       110.96
+Net Amount       -93649.21

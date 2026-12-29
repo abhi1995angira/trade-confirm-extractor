@@ -4,24 +4,24 @@
   "settlement_no": "0533224",
   "trades": [
     {
-      "order_no": "1300743469555623",
+      "order_no": "1300114832269481",
       "trade_no": "83197857",
       "trade_time": "10:02:28",
-      "symbol": "INFY",
-      "isin": "INE009A01021",
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
       "exchange": "NSE",
-      "side": "BUY",
-      "qty": 29,
-      "price": "1536.23"
+      "side": "SELL",
+      "qty": 32,
+      "price": "1619.25"
     }
   ],
   "charges": {
     "brokerage": "0.00",
-    "stt": "44.55",
-    "exchange_txn": "1.32",
-    "sebi_fee": "0.04",
-    "stamp_duty": "6.68",
-    "gst": "0.24"
+    "stt": "51.82",
+    "exchange_txn": "1.54",
+    "sebi_fee": "0.05",
+    "stamp_duty": "0.00",
+    "gst": "0.29"
   },
-  "net_amount": "-44603.50"
+  "net_amount": "51762.30"
 }

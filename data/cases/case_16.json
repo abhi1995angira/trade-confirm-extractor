@@ -1,38 +1,38 @@
 {
-  "contract_note_no": "CNT-26/27-7722606",
-  "trade_date": "2026-11-27",
-  "settlement_no": "5866294",
+  "contract_note_no": "CNT-26/27-4374922",
+  "trade_date": "2026-11-11",
+  "settlement_no": "3426900",
   "trades": [
     {
-      "order_no": "1300811164978375",
-      "trade_no": "43308443",
-      "trade_time": "11:40:42",
-      "symbol": "SBIN",
-      "isin": "INE062A01020",
-      "exchange": "NSE",
-      "side": "SELL",
-      "qty": 53,
-      "price": "761.98"
+      "order_no": "1300626594012825",
+      "trade_no": "43046464",
+      "trade_time": "14:31:10",
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "exchange": "BSE",
+      "side": "BUY",
+      "qty": 52,
+      "price": "1716.16"
     },
     {
-      "order_no": "1300519083705463",
-      "trade_no": "39854548",
-      "trade_time": "11:03:59",
-      "symbol": "RELIANCE",
-      "isin": "INE002A01018",
-      "exchange": "NSE",
+      "order_no": "1300642773523346",
+      "trade_no": "85863473",
+      "trade_time": "14:00:30",
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "exchange": "BSE",
       "side": "BUY",
-      "qty": 49,
-      "price": "1337.36"
+      "qty": 54,
+      "price": "2289.54"
     }
   ],
   "charges": {
     "brokerage": "0.00",
-    "stt": "105.92",
-    "exchange_txn": "3.15",
-    "sebi_fee": "0.11",
-    "stamp_duty": "9.83",
-    "gst": "0.59"
+    "stt": "212.88",
+    "exchange_txn": "6.32",
+    "sebi_fee": "0.21",
+    "stamp_duty": "31.93",
+    "gst": "1.18"
   },
-  "net_amount": "-25265.30"
+  "net_amount": "-213128.00"
 }

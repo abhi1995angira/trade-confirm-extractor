@@ -1,18 +1,24 @@
+Hi Rahul,
+
+Sending yesterday's contract note, can you check the charges?
+
 CONTRACT NOTE CUM TAX INVOICE (synthetic)
-Contract Note No: CNT-26/27-3340845
-Trade Date: 26/11/2026    Settlement No: 2472189
+Contract Note No: CNT-26/27-2592974
+Trade Date: 24/11/2026    Settlement No: 3971793
 
 Order No          Trade No  Time      Symbol      ISIN          Exch  B/S    Qty      Rate
-1300744657758783  33357554  14:51:09  ITC         INE154A01025  NSE   BUY     54    422.29
-1300865134782024  87844239  14:46:19  ASIANPAINT  INE021A01026  NSE   BUY     39   2352.23
-1300873910680258  32775593  15:14:49  ICICIBANK   INE090A01021  NSE   SELL    87   1295.45
-1300260924151492  51663795  11:17:41  HDFCBANK    INE040A01034  NSE   SELL    12   1663.24
+1300759707157168  30005727  14:12:57  RELIANCE    INE002A01018  NSE   SELL    72   1331.36
+1300400755918055  15354599  12:30:24  INFY        INE009A01021  NSE   BUY     56   1550.19
+1300961575036636  64543049  14:53:57  TCS         INE467B01029  NSE   BUY     46   3563.72
 
 Brokerage             0.00
-STT                 247.20
-Exchange Txn          7.34
-SEBI Fee              0.25
-Stamp Duty           17.18
-GST                   1.37
-Total Charges       273.34
-Net Amount        17849.06
+STT                 346.60
+Exchange Txn         10.29
+SEBI Fee              0.35
+Stamp Duty           37.61
+GST                   1.92
+Total Charges       396.77
+Net Amount      -155280.61
+
+Thanks
+Sanjay Malhotra

@@ -1,38 +1,38 @@
 {
-  "contract_note_no": "CNT-26/27-3971793",
-  "trade_date": "2026-11-30",
-  "settlement_no": "2726327",
+  "contract_note_no": "CNT-26/27-8519948",
+  "trade_date": "2026-11-02",
+  "settlement_no": "1344047",
   "trades": [
     {
-      "order_no": "1300046646362417",
-      "trade_no": "58024342",
-      "trade_time": "11:09:43",
-      "symbol": "SBIN",
-      "isin": "INE062A01020",
-      "exchange": "NSE",
-      "side": "SELL",
-      "qty": 47,
-      "price": "770.20"
-    },
-    {
-      "order_no": "1300450433461315",
-      "trade_no": "93303777",
-      "trade_time": "10:39:24",
+      "order_no": "1300595865453957",
+      "trade_no": "18181586",
+      "trade_time": "12:06:16",
       "symbol": "TCS",
       "isin": "INE467B01029",
-      "exchange": "NSE",
+      "exchange": "BSE",
+      "side": "BUY",
+      "qty": 75,
+      "price": "3428.85"
+    },
+    {
+      "order_no": "1300940251608167",
+      "trade_no": "81286543",
+      "trade_time": "10:40:58",
+      "symbol": "INFY",
+      "isin": "INE009A01021",
+      "exchange": "BSE",
       "side": "SELL",
-      "qty": 100,
-      "price": "3558.43"
+      "qty": 65,
+      "price": "1432.52"
     }
   ],
   "charges": {
     "brokerage": "0.00",
-    "stt": "392.04",
-    "exchange_txn": "11.64",
-    "sebi_fee": "0.39",
-    "stamp_duty": "0.00",
-    "gst": "2.17"
+    "stt": "350.28",
+    "exchange_txn": "10.40",
+    "sebi_fee": "0.35",
+    "stamp_duty": "38.57",
+    "gst": "1.94"
   },
-  "net_amount": "391636.16"
+  "net_amount": "-164451.49"
 }

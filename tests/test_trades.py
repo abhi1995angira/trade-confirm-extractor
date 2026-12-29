@@ -33,7 +33,6 @@ def trades_csv(tmp_path: Path) -> Path:
     return path
 
 
-# Worked example: read this one, then write the TODOs below in the same style.
 def test_reads_all_valid_rows(trades_csv: Path) -> None:
     trades = list(read_trades(trades_csv))
     assert len(trades) == 3

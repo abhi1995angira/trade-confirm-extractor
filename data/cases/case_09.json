@@ -1,60 +1,38 @@
 {
-  "contract_note_no": "CNT-26/27-7231838",
-  "trade_date": "2026-11-04",
-  "settlement_no": "5944126",
+  "contract_note_no": "CNT-26/27-7082668",
+  "trade_date": "2026-11-06",
+  "settlement_no": "1065818",
   "trades": [
     {
-      "order_no": "1300369642176604",
-      "trade_no": "12823170",
-      "trade_time": "14:36:17",
-      "symbol": "ICICIBANK",
-      "isin": "INE090A01021",
+      "order_no": "1300643806247029",
+      "trade_no": "63606628",
+      "trade_time": "12:32:41",
+      "symbol": "ITC",
+      "isin": "INE154A01025",
       "exchange": "NSE",
       "side": "SELL",
-      "qty": 16,
-      "price": "1291.95"
+      "qty": 96,
+      "price": "404.86"
     },
     {
-      "order_no": "1300067135076022",
-      "trade_no": "40728046",
-      "trade_time": "09:51:48",
-      "symbol": "BHARTIARTL",
-      "isin": "INE397D01024",
-      "exchange": "NSE",
-      "side": "BUY",
-      "qty": 1,
-      "price": "1556.82"
-    },
-    {
-      "order_no": "1300535449182375",
-      "trade_no": "38754377",
-      "trade_time": "14:09:29",
-      "symbol": "INFY",
-      "isin": "INE009A01021",
+      "order_no": "1300054785667210",
+      "trade_no": "24716857",
+      "trade_time": "10:38:28",
+      "symbol": "TCS",
+      "isin": "INE467B01029",
       "exchange": "NSE",
       "side": "BUY",
       "qty": 66,
-      "price": "1553.95"
-    },
-    {
-      "order_no": "1300450144771997",
-      "trade_no": "35556386",
-      "trade_time": "10:06:30",
-      "symbol": "RELIANCE",
-      "isin": "INE002A01018",
-      "exchange": "NSE",
-      "side": "SELL",
-      "qty": 32,
-      "price": "1329.04"
+      "price": "3674.06"
     }
   ],
   "charges": {
     "brokerage": "0.00",
-    "stt": "167.32",
-    "exchange_txn": "4.97",
-    "sebi_fee": "0.17",
-    "stamp_duty": "15.62",
-    "gst": "0.93"
+    "stt": "281.35",
+    "exchange_txn": "8.36",
+    "sebi_fee": "0.28",
+    "stamp_duty": "36.37",
+    "gst": "1.56"
   },
-  "net_amount": "-41106.05"
+  "net_amount": "-203949.32"
 }

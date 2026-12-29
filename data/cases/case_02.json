@@ -4,24 +4,24 @@
   "settlement_no": "0109031",
   "trades": [
     {
-      "order_no": "1300771590378377",
-      "trade_no": "83140807",
-      "trade_time": "13:04:06",
-      "symbol": "HDFCBANK",
-      "isin": "INE040A01034",
+      "order_no": "1300217158893990",
+      "trade_no": "97226012",
+      "trade_time": "14:12:36",
+      "symbol": "INFY",
+      "isin": "INE009A01021",
       "exchange": "NSE",
       "side": "BUY",
-      "qty": 72,
-      "price": "1652.17"
+      "qty": 65,
+      "price": "1439.05"
     }
   ],
   "charges": {
     "brokerage": "0.00",
-    "stt": "118.96",
-    "exchange_txn": "3.53",
-    "sebi_fee": "0.12",
-    "stamp_duty": "17.84",
-    "gst": "0.66"
+    "stt": "93.54",
+    "exchange_txn": "2.78",
+    "sebi_fee": "0.09",
+    "stamp_duty": "14.03",
+    "gst": "0.52"
   },
-  "net_amount": "-119097.35"
+  "net_amount": "-93649.21"
 }
